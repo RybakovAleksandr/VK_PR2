@@ -16,7 +16,7 @@
         <mxCell id="ciLiK8TKAJKPUjuiW-Hj-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kafka" vertex="1">
           <mxGeometry height="60" width="120" x="305" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-21" edge="1" parent="1" source="ciLiK8TKAJKPUjuiW-Hj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ciLiK8TKAJKPUjuiW-Hj-2">
+        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-21" edge="1" parent="1" source="ciLiK8TKAJKPUjuiW-Hj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=default;dashed=1;" target="ciLiK8TKAJKPUjuiW-Hj-2">
           <mxGeometry relative="1" x="0.2364" as="geometry">
             <Array as="points">
               <mxPoint x="650" y="450" />
@@ -35,16 +35,16 @@
         <mxCell id="ciLiK8TKAJKPUjuiW-Hj-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Суточный&amp;nbsp;&lt;/div&gt;&lt;div&gt;SQL-пересчет&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1370" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-5" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;Текущие показания -&lt;/div&gt;&lt;div&gt;живой мониторинг&lt;/div&gt;" vertex="1">
+        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-5" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;PostgreSQL&lt;/div&gt;&lt;div&gt;Текущие показания -&lt;/div&gt;&lt;div&gt;живой мониторинг&lt;/div&gt;" vertex="1">
           <mxGeometry height="150" width="120" x="985" y="160" as="geometry" />
         </mxCell>
         <mxCell id="ciLiK8TKAJKPUjuiW-Hj-16" edge="1" parent="1" source="ciLiK8TKAJKPUjuiW-Hj-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ciLiK8TKAJKPUjuiW-Hj-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;Журнал&lt;/div&gt;&lt;div&gt;измерений&lt;/div&gt;" vertex="1">
+        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;PostgreSQL&lt;/div&gt;&lt;div&gt;Журнал&lt;/div&gt;&lt;div&gt;измерений&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="130" x="980" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;Суточный&lt;/div&gt;&lt;div&gt;отчет&lt;/div&gt;" vertex="1">
+        <mxCell id="ciLiK8TKAJKPUjuiW-Hj-7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;PostgreSQL&lt;/div&gt;&lt;div&gt;Суточный&lt;/div&gt;&lt;div&gt;отчет&lt;/div&gt;" vertex="1">
           <mxGeometry height="150" width="110" x="1750" y="455" as="geometry" />
         </mxCell>
         <mxCell id="ciLiK8TKAJKPUjuiW-Hj-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="JSON: event_id, sensor_id, event_time, temperature_c" vertex="1">
@@ -85,6 +85,30 @@
         </mxCell>
         <mxCell id="ciLiK8TKAJKPUjuiW-Hj-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Заменить итог за сутки: количество и средняя температура" vertex="1">
           <mxGeometry height="30" width="200" x="1520" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-1" parent="1" style="text;whiteSpace=wrap;" value="Запись в журнал и обновление текущего показания — одна транзакция" vertex="1">
+          <mxGeometry height="30" width="150" x="760" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-2" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Легенда" vertex="1">
+          <mxGeometry height="100" width="320" x="60" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-8" edge="1" parent="Oqm5NqjjdE7SQZPALSxn-2" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="44.5" as="sourcePoint" />
+            <mxPoint x="140" y="44.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-4" parent="Oqm5NqjjdE7SQZPALSxn-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Данные" vertex="1">
+          <mxGeometry height="30" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-9" edge="1" parent="Oqm5NqjjdE7SQZPALSxn-2" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="110" y="80" as="sourcePoint" />
+            <mxPoint x="180" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Oqm5NqjjdE7SQZPALSxn-5" parent="Oqm5NqjjdE7SQZPALSxn-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Подтверждение" vertex="1">
+          <mxGeometry height="40" width="320" y="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
